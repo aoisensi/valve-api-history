@@ -1,7 +1,7 @@
 {
   "result": {
     "status": 1,
-    "items_game_url": "http://media.steampowered.com/apps/440/scripts/items/items_game.4619d9a62858cc1211292c217c50561d11cfefff.txt",
+    "items_game_url": "http://media.steampowered.com/apps/440/scripts/items/items_game.ab28069b60b048e5b799e14253862282b6089c08.txt",
     "qualities": {
       "Normal": 0,
       "rarity1": 1,
@@ -11643,6 +11643,83 @@
         "name": "#Attrib_Particle428"
       },
       {
+        "system": "unusual_celestialdial_teamcolor_red",
+        "id": 429,
+        "attach_to_rootbone": true,
+        "attachment": "unusual",
+        "name": "#Attrib_Particle429"
+      },
+      {
+        "system": "unusual_celestialdial_teamcolor_blue",
+        "id": 430,
+        "attach_to_rootbone": true,
+        "attachment": "unusual",
+        "name": "#Attrib_Particle430"
+      },
+      {
+        "system": "unusual_celestialdial_purple_parent",
+        "id": 431,
+        "attach_to_rootbone": true,
+        "attachment": "unusual",
+        "name": "#Attrib_Particle431"
+      },
+      {
+        "system": "unusual_celestialdial_green_parent",
+        "id": 432,
+        "attach_to_rootbone": true,
+        "attachment": "unusual",
+        "name": "#Attrib_Particle432"
+      },
+      {
+        "system": "unusual_companygift_teamcolor_red",
+        "id": 433,
+        "attach_to_rootbone": true,
+        "attachment": "unusual",
+        "name": "#Attrib_Particle433"
+      },
+      {
+        "system": "unusual_companygift_teamcolor_blue",
+        "id": 434,
+        "attach_to_rootbone": true,
+        "attachment": "unusual",
+        "name": "#Attrib_Particle434"
+      },
+      {
+        "system": "unusual_fimbulwinter_teamcolor_red",
+        "id": 435,
+        "attach_to_rootbone": true,
+        "attachment": "unusual",
+        "name": "#Attrib_Particle435"
+      },
+      {
+        "system": "unusual_fimbulwinter_teamcolor_blue",
+        "id": 436,
+        "attach_to_rootbone": true,
+        "attachment": "unusual",
+        "name": "#Attrib_Particle436"
+      },
+      {
+        "system": "unusual_gildedsnowflakes_teamcolor_red",
+        "id": 437,
+        "attach_to_rootbone": true,
+        "attachment": "unusual",
+        "name": "#Attrib_Particle437"
+      },
+      {
+        "system": "unusual_gildedsnowflakes_teamcolor_blue",
+        "id": 438,
+        "attach_to_rootbone": true,
+        "attachment": "unusual",
+        "name": "#Attrib_Particle438"
+      },
+      {
+        "system": "unusual_gildedsnowflakes_parent_white",
+        "id": 439,
+        "attach_to_rootbone": true,
+        "attachment": "unusual",
+        "name": "#Attrib_Particle439"
+      },
+      {
         "system": "weapon_unusual_hot",
         "id": 701,
         "attach_to_rootbone": false,
@@ -13157,6 +13234,72 @@
         "id": 3242,
         "attach_to_rootbone": false,
         "name": "#Attrib_Particle3242"
+      },
+      {
+        "system": "utaunt_spiralcool_green_parent",
+        "id": 3243,
+        "attach_to_rootbone": false,
+        "name": "#Attrib_Particle3243"
+      },
+      {
+        "system": "utaunt_spiralcool_orange_parent",
+        "id": 3244,
+        "attach_to_rootbone": false,
+        "name": "#Attrib_Particle3244"
+      },
+      {
+        "system": "utaunt_spiralcool_purple_parent",
+        "id": 3245,
+        "attach_to_rootbone": false,
+        "name": "#Attrib_Particle3245"
+      },
+      {
+        "system": "utaunt_frost_whirlwind6_teamcolor_red",
+        "id": 3246,
+        "attach_to_rootbone": false,
+        "name": "#Attrib_Particle3246"
+      },
+      {
+        "system": "utaunt_frost_whirlwind6_teamcolor_blue",
+        "id": 3247,
+        "attach_to_rootbone": false,
+        "name": "#Attrib_Particle3247"
+      },
+      {
+        "system": "utaunt_frost_whirlwind6_aurora_parent",
+        "id": 3248,
+        "attach_to_rootbone": false,
+        "name": "#Attrib_Particle3248"
+      },
+      {
+        "system": "utaunt_ornamental_orb_parent",
+        "id": 3249,
+        "attach_to_rootbone": false,
+        "name": "#Attrib_Particle3249"
+      },
+      {
+        "system": "utaunt_winterwisp_teamcolor_red",
+        "id": 3250,
+        "attach_to_rootbone": false,
+        "name": "#Attrib_Particle3250"
+      },
+      {
+        "system": "utaunt_winterwisp_teamcolor_blue",
+        "id": 3251,
+        "attach_to_rootbone": false,
+        "name": "#Attrib_Particle3251"
+      },
+      {
+        "system": "utaunt_winterwisp_purple_parent",
+        "id": 3252,
+        "attach_to_rootbone": false,
+        "name": "#Attrib_Particle3252"
+      },
+      {
+        "system": "utaunt_winterwisp_green_parent",
+        "id": 3253,
+        "attach_to_rootbone": false,
+        "name": "#Attrib_Particle3253"
       },
       {
         "system": "killstreak_eyeglow_4_teamcolor_red",
